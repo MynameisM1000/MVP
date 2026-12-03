@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Healthy Station — вкусная и доступная еда для студентов. Закажи обед заранее и забери между парами." />
+<title>Healthy Station — ешь лучше, успевай больше</title>
+<style>
+:root{--green:#174f38;--green2:#2f7653;--lime:#d7f36a;--cream:#f7f7ef;--ink:#18231d;--muted:#66736b;--white:#fff;--line:#e5e9df;--orange:#f4a261}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}.nav{height:78px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:10px;font-weight:900;letter-spacing:-.7px;font-size:19px}.logo{width:34px;height:34px;border-radius:11px;background:var(--lime);display:grid;place-items:center;color:var(--green);font-size:20px}.navlinks{display:flex;gap:28px;color:#536158;font-size:14px;font-weight:650}.nav-cta,.btn{border:0;background:var(--green);color:white;padding:13px 19px;border-radius:999px;font-weight:750;font-size:14px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:.2s}.nav-cta:hover,.btn:hover{background:var(--green2);transform:translateY(-1px)}.hero{padding:46px 0 76px;display:grid;grid-template-columns:1.02fr .98fr;gap:44px;align-items:center}.eyebrow{display:inline-flex;gap:8px;align-items:center;background:#eaf2df;color:var(--green);padding:8px 12px;border-radius:999px;font-size:12px;font-weight:800;letter-spacing:.5px;text-transform:uppercase}.dot{width:7px;height:7px;background:#79a84c;border-radius:50%}h1{font-size:clamp(44px,6vw,70px);line-height:.99;letter-spacing:-4px;margin:22px 0 18px;max-width:620px}h1 span{color:var(--green2)}.lead{font-size:17px;line-height:1.65;color:var(--muted);max-width:510px;margin:0 0 27px}.hero-actions{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.btn.secondary{background:transparent;color:var(--green);border:1px solid #cbd7c9}.micro{font-size:12px;color:var(--muted);margin-top:17px}.visual{position:relative;min-height:450px;border-radius:30px;background:#dce8d3;overflow:hidden;display:grid;place-items:center}.visual:before{content:"";position:absolute;width:340px;height:340px;border-radius:50%;background:#c2dc9e;top:-110px;right:-75px}.visual:after{content:"";position:absolute;width:240px;height:240px;border-radius:50%;background:#f5e9bd;bottom:-115px;left:-70px}.food-photo{position:relative;z-index:1;width:82%;height:340px;object-fit:cover;border-radius:24px;box-shadow:0 22px 55px #24452d35;transform:rotate(-3deg)}.float-card{position:absolute;z-index:2;background:white;padding:13px 16px;border-radius:16px;box-shadow:0 12px 30px #24452d20;font-size:13px;font-weight:800}.float-card.top{top:35px;left:22px}.float-card.bottom{right:18px;bottom:35px}.float-card small{display:block;color:var(--muted);font-weight:500;margin-top:4px}.section{padding:76px 0}.section.white{background:white}.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:30px}.kicker{font-size:12px;color:var(--green2);font-weight:850;letter-spacing:1.2px;text-transform:uppercase}.section h2{font-size:clamp(30px,4vw,44px);letter-spacing:-2px;line-height:1.05;margin:10px 0 0}.section-sub{max-width:380px;color:var(--muted);line-height:1.6;font-size:14px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.meal{border:1px solid var(--line);border-radius:22px;overflow:hidden;background:#fff}.meal img{width:100%;height:205px;object-fit:cover;display:block}.meal-body{padding:19px}.meal-top{display:flex;justify-content:space-between;gap:12px;align-items:start}.meal h3{margin:0;font-size:18px;letter-spacing:-.4px}.price{font-weight:900;color:var(--green);white-space:nowrap}.meal p{color:var(--muted);font-size:13px;line-height:1.55;margin:10px 0 16px}.tag{display:inline-block;padding:6px 9px;border-radius:999px;background:#f0f4e9;color:#4c6c45;font-size:11px;font-weight:800}.how-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.step{padding:25px;border-radius:20px;background:var(--cream);border:1px solid var(--line)}.num{width:36px;height:36px;border-radius:12px;background:var(--lime);display:grid;place-items:center;font-weight:900;color:var(--green)}.step h3{margin:18px 0 8px;font-size:18px}.step p{margin:0;color:var(--muted);font-size:14px;line-height:1.6}.benefits{display:grid;grid-template-columns:1fr 1fr;gap:14px}.benefit{display:flex;gap:14px;padding:18px;background:#f6f8f2;border-radius:17px}.benefit-icon{width:42px;height:42px;flex:none;border-radius:14px;background:#e4efda;display:grid;place-items:center;font-size:20px}.benefit b{display:block;margin:2px 0 5px}.benefit span{font-size:13px;line-height:1.5;color:var(--muted)}.order{background:var(--green);color:white;border-radius:28px;padding:42px;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}.order h2{font-size:clamp(30px,4vw,43px);letter-spacing:-1.8px;line-height:1.05;margin:10px 0 15px}.order p{color:#d0dfd4;line-height:1.65;font-size:14px;max-width:430px}.order .kicker{color:var(--lime)}.form{background:white;color:var(--ink);border-radius:20px;padding:23px;display:grid;gap:12px}.form label{font-size:12px;font-weight:800;color:#526057}.form input,.form select{width:100%;margin-top:6px;padding:13px 14px;border:1px solid #dce4da;border-radius:11px;font:inherit;font-size:14px;background:#fff;outline:none}.form input:focus,.form select:focus{border-color:var(--green2);box-shadow:0 0 0 3px #2f76531a}.form .btn{width:100%;margin-top:4px}.fine{font-size:11px;color:#758078;line-height:1.45}.hp-field{position:absolute!important;left:-10000px!important;width:1px!important;height:1px!important;overflow:hidden!important}.success{display:none;background:#eaf5e7;color:#174f38;border-radius:12px;padding:12px;font-size:13px;font-weight:700}.footer{padding:30px 0;color:#778279;font-size:12px;display:flex;justify-content:space-between;gap:20px}.footer strong{color:var(--green)}
+@media(max-width:800px){.navlinks{display:none}.hero{grid-template-columns:1fr;padding-top:28px;gap:30px}.visual{min-height:340px}.food-photo{height:260px}.section{padding:56px 0}.section-head{display:block}.section-sub{margin-top:14px}.cards{grid-template-columns:1fr 1fr}.how-grid{grid-template-columns:1fr}.order{grid-template-columns:1fr;padding:28px}.benefits{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.wrap{width:min(100% - 28px,1120px)}.nav{height:66px}.nav-cta{padding:11px 14px;font-size:12px}h1{letter-spacing:-2.7px}.lead{font-size:15px}.visual{min-height:290px}.food-photo{height:220px;width:84%}.float-card{font-size:11px;padding:10px 12px}.cards{grid-template-columns:1fr}.meal img{height:215px}.benefits{grid-template-columns:1fr}.order{padding:24px 18px}.footer{flex-direction:column}}
+</style>
+</head>
+<body>
+<header class="wrap nav">
+  <a class="brand" href="#home"><span class="logo">✳</span> HEALTHY STATION</a>
+  <nav class="navlinks"><a href="#menu">Меню</a><a href="#how">Как это работает</a><a href="#why">Почему мы</a></nav>
+  <a class="nav-cta" href="#order">Заказать обед ↗</a>
+</header>
+<main>
+<section class="wrap hero" id="home">
+  <div>
+    <div class="eyebrow"><span class="dot"></span> Умная еда для студенческой жизни</div>
+    <h1>Ешь лучше.<br><span>Успевай больше.</span></h1>
+    <p class="lead">Полезные перекусы и сытные обеды рядом с кампусом — быстро, вкусно и по студенческой цене. Забирай между парами, не трать время на поиски.</p>
+    <div class="hero-actions"><a class="btn" href="#menu">Посмотреть меню <span style="margin-left:8px">→</span></a><a class="btn secondary" href="#how">Как это работает</a></div>
+    <div class="micro">🥗 Простые ингредиенты&nbsp;&nbsp; · &nbsp;&nbsp;⏱ Быстрое получение&nbsp;&nbsp; · &nbsp;&nbsp;₸ Доступные цены</div>
+  </div>
+  <div class="visual">
+    <div class="float-card top">Свежо каждый день<small>Вкусно и без лишней суеты</small></div>
+    <img class="food-photo" src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=1000&q=85" alt="Свежий боул с овощами и полезными ингредиентами" />
+    <div class="float-card bottom">Обед от 1 490 ₸<small>Пример цены для MVP</small></div>
+  </div>
+</section>
+<section class="section white" id="menu">
+  <div class="wrap">
+    <div class="section-head"><div><div class="kicker">Меню Healthy Station</div><h2>Полезно — не значит дорого</h2></div><p class="section-sub">Три примера блюд для тестового меню. Состав и цены можно адаптировать под ваш кампус и поставщиков.</p></div>
+    <div class="cards">
+      <article class="meal"><img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80" alt="Овощной салат"/><div class="meal-body"><div class="meal-top"><h3>Fresh Salad</h3><span class="price">1 490 ₸</span></div><p>Свежие овощи, зелень, сезонные добавки и лёгкая заправка.</p><span class="tag">Лёгкий обед</span></div></article>
+      <article class="meal"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=80" alt="Боул с рисом и овощами"/><div class="meal-body"><div class="meal-top"><h3>Energy Bowl</h3><span class="price">1 890 ₸</span></div><p>Сытный боул с крупой, овощами и источником белка.</p><span class="tag">Сытный выбор</span></div></article>
+      <article class="meal"><img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=900&q=80" alt="Сэндвич с овощами"/><div class="meal-body"><div class="meal-top"><h3>Campus Sandwich</h3><span class="price">1 190 ₸</span></div><p>Сэндвич с овощами и начинкой — удобно взять с собой.</p><span class="tag">Можно перекусить на ходу</span></div></article>
+    </div>
+  </div>
+</section>
+<section class="section" id="how"><div class="wrap">
+  <div class="section-head"><div><div class="kicker">Всего три шага</div><h2>Обед без очередей и лишних хлопот</h2></div><p class="section-sub">Закажи заранее и забери в удобное время. MVP проверяет спрос на такую услугу в студенческой среде.</p></div>
+  <div class="how-grid">
+    <div class="step"><div class="num">01</div><h3>Выбери блюдо</h3><p>Посмотри меню и выбери то, что подходит по вкусу и бюджету.</p></div>
+    <div class="step"><div class="num">02</div><h3>Оставь заявку</h3><p>Укажи имя, контакт и удобное время получения заказа.</p></div>
+    <div class="step"><div class="num">03</div><h3>Забери у кампуса</h3><p>Получи готовую еду в выбранной точке и возвращайся к своим делам.</p></div>
+  </div>
+</div></section>
+<section class="section white" id="why"><div class="wrap">
+  <div class="section-head"><div><div class="kicker">Создано для студентов</div><h2>Меньше компромиссов каждый день</h2></div><p class="section-sub">Мы отталкиваемся от проблемы из исследования: времени мало, бюджет ограничен, а фастфуд часто оказывается самым простым вариантом.</p></div>
+  <div class="benefits">
+    <div class="benefit"><div class="benefit-icon">⏱</div><div><b>Экономия времени</b><span>Предзаказ помогает забрать еду между занятиями.</span></div></div>
+    <div class="benefit"><div class="benefit-icon">₸</div><div><b>Понятная цена</b><span>Позиции меню с ценами, которые можно сравнить заранее.</span></div></div>
+    <div class="benefit"><div class="benefit-icon">🥬</div><div><b>Более полезный выбор</b><span>Альтернатива привычному фастфуду рядом с кампусом.</span></div></div>
+    <div class="benefit"><div class="benefit-icon">📍</div><div><b>Рядом с учёбой</b><span>Точка выдачи планируется в удобном месте около университета.</span></div></div>
+  </div>
+</div></section>
+<section class="section"><div class="wrap order" id="order">
+  <div><div class="kicker">Попробуй первым</div><h2>Хочешь здоровый обед прямо в кампусе?</h2><p>Оставь заявку — мы проверяем интерес студентов к Healthy Station и собираем первые предпочтения по меню. Это тестовая версия проекта: заявка не является подтверждённым заказом.</p></div>
+  <form class="form" id="leadForm">
+    <label>Как тебя зовут<input name="name" placeholder="Твоё имя" required minlength="2" /></label>
+    <label>Телефон или Instagram<input name="contact" placeholder="Например, +7 777 123 45 67" required /></label>
+    <label>Что бы ты выбрал(а)?<select name="meal"><option>Fresh Salad — 1 490 ₸</option><option>Energy Bowl — 1 890 ₸</option><option>Campus Sandwich — 1 190 ₸</option><option>Хочу увидеть всё меню</option></select></label>
+    <label>Когда удобнее забрать?<select name="time"><option>Между 10:00 и 12:00</option><option>Между 12:00 и 14:00</option><option>Между 14:00 и 16:00</option></select></label>
+    <label class="hp-field" aria-hidden="true">Не заполняйте это поле<input name="website" tabindex="-1" autocomplete="off" /></label>
+    <button class="btn" type="submit" id="submitBtn">Отправить заявку в Telegram →</button>
+    <div class="success" id="success" role="status" aria-live="polite"></div>
+    <div class="fine">Заявка отправится команде Healthy Station в Telegram. Это предварительная заявка, не подтверждение оплаты или наличия блюда.</div>
+  </form>
+</div></section>
+</main>
+<footer class="wrap footer"><div><strong>✳ HEALTHY STATION</strong> — ешь лучше, успевай больше.</div><div>Учебный MVP · Концепт и цены демонстрационные</div></footer>
+<script>
+const leadForm = document.getElementById('leadForm');
+const submitBtn = document.getElementById('submitBtn');
+const successBox = document.getElementById('success');
+leadForm.addEventListener('submit', async (event) => {
+  event.preventDefault();
+  if (!leadForm.reportValidity()) return;
+  const data = Object.fromEntries(new FormData(leadForm).entries());
+  submitBtn.disabled = true;
+  submitBtn.textContent = 'Отправляем…';
+  successBox.style.display = 'none';
+  try {
+    const response = await fetch('/api/order', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(data)
+    });
+    const result = await response.json().catch(() => ({}));
+    if (!response.ok) throw new Error(result.error || 'Не удалось отправить заявку. Попробуйте позже.');
+    successBox.textContent = 'Заявка отправлена! Команда Healthy Station получила её в Telegram. Мы свяжемся с тобой.';
+    successBox.style.display = 'block';
+    leadForm.reset();
+    submitBtn.textContent = 'Заявка отправлена ✓';
+    setTimeout(() => { submitBtn.disabled = false; submitBtn.textContent = 'Отправить ещё одну заявку →'; }, 3500);
+  } catch (error) {
+    successBox.textContent = error.message + ' Если ошибка повторяется, сообщите команде проекта.';
+    successBox.style.display = 'block';
+    successBox.style.background = '#fff0e8';
+    successBox.style.color = '#8a3518';
+    submitBtn.disabled = false;
+    submitBtn.textContent = 'Повторить отправку →';
+  }
+});
+</script>
+</body>
+</html>
